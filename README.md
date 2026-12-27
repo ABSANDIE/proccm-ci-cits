@@ -2,7 +2,7 @@
 
 Stata code for the analysis in:
 
-> Sandie AB, Togola B, Mamadou S, Guindo L, Ouattara AF, Keita Y, Yapi R, Spears T, Koffi-Kouakou JdA, Cisse AB, Rusangwa C, Beckerman J, Treleaven E, Cousens S, Amon Akissi Tanoh M, Johnson A. *Improving health service utilization through proactive community case management in Côte d'Ivoire: a controlled interrupted time series analysis.* Submitted to BMJ Global Health, 2026. Preprint: medRxiv, DOI to be added.
+> Sandie AB, Togola B, Mamadou S, Guindo L, Ouattara AF, Keita Y, Yapi R, Spears T, Koffi-Kouakou JdA, Cisse AB, Rusangwa C, Beckerman J, Treleaven E, Cousens S, Amon Akissi Tanoh M, Johnson A. *Improving health service utilization through proactive community case management in Côte d'Ivoire: a controlled interrupted time series analysis.* Submitted to BMJ Global Health, 2026. Preprint (medRxiv): [https://doi.org/10.64898/2026.11.26.26369076](https://doi.org/10.64898/2026.11.26.26369076)
 
 The study compares Madinani, the district where Proactive Community Case Management (ProCCM) was launched in December 2022, with 20 comparison districts matched on their pre-intervention trajectory. It uses monthly DHIS-2 data from January 2019 to December 2024. Effects are estimated with multilevel negative binomial models (`menbreg`, district random intercept, log denominator as offset) and reported as ratios of rate ratios.
 

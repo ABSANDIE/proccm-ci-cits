@@ -8,3 +8,14 @@ authors:
     given-names: Arsène Brunelle
     affiliation: Muso Health
 repository-code: "https://github.com/ABSANDIE/proccm-ci-cits"
+preferred-citation:
+  type: article
+  title: "Improving health service utilization through proactive community case management in Côte d'Ivoire: a controlled interrupted time series analysis"
+  authors:
+    - family-names: Sandie
+      given-names: Arsène Brunelle
+    - name: "et al."
+  year: 2026
+  doi: "10.64898/2026.11.26.26369076"
+  url: "https://doi.org/10.64898/2026.11.26.26369076"
+  notes: "Preprint, medRxiv"
