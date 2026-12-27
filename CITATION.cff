@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "ProCCM Côte d'Ivoire: controlled interrupted time series (Stata code)"
+type: software
+license: MIT
+authors:
+  - family-names: Sandie
+    given-names: Arsène Brunelle
+    affiliation: Muso Health
+repository-code: "https://github.com/ABSANDIE/proccm-ci-cits"
